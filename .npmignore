@@ -1,0 +1,34 @@
+# Source files (we publish lib/)
+src/
+*.ts
+tsconfig.json
+
+# Development
+.vscode/
+.idea/
+.git/
+.github/
+.gitignore
+.env
+.env.example
+
+# Test files
+*.test.js
+*.test.ts
+coverage/
+
+# Build tools
+jest.config.js
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Documentation (separate from package)
+docs/
+examples/
+
+# Dependencies info
+package-lock.json
+yarn.lock
